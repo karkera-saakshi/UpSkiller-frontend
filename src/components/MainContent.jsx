@@ -16,7 +16,8 @@ export default function MainContent({ data }) {
         <h2 className="font-serif text-[40px] leading-[44px] text-editorial md:text-[56px] md:leading-[60px]">
           {data.heading}
         </h2>
-        <p className={`mt-8 text-lg leading-8 ${data.imageLeft ? '' : 'max-w-md'}`}>{data.body}</p>
+        {/* <p className={`mt-8 text-lg leading-8 ${data.imageLeft ? '' : 'max-w-md'}`}>{data.body}</p> */}
+        <p className="mt-8 text-lg leading-8">{data.body}</p>
         <ul className="mt-8 grid gap-4 sm:grid-cols-2">
           {data.features.map((text) => (
             <li key={text} className="rounded-lg border-l-4 border-editorial bg-white px-5 py-3 text-base font-semibold leading-6 text-ink shadow-md motion-safe:transition-transform motion-safe:hover:-translate-y-1">
@@ -24,6 +25,9 @@ export default function MainContent({ data }) {
             </li>
           ))}
         </ul>
+        <button type="button" className="mt-8 rounded-lg bg-coral px-8 py-4 font-bold text-ink motion-safe:transition-transform motion-safe:hover:-translate-y-1">
+          {data.imageLeft ? 'Register as Instructor' : 'Register as Learner'}
+        </button>
       </div>
 
       <img

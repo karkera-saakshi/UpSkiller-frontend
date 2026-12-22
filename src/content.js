@@ -28,6 +28,7 @@ export const sections = [
       'Upload your own courses with lessons, resources and assessments.',
       'Collect feedback from your students and keep improving your courses.',
       'Your content stays protected with secure, role-based access.',
+      'Not comfortable in English? Switch to Hindi or Marathi in Language settings.',
     ],
     image: 'teacher.png',
     alt: 'Illustration of a teacher speaking to three students in front of a whiteboard',
