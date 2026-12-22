@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+html { scroll-behavior: smooth; }
+body { @apply bg-ivory text-ink font-sans; overflow-x: hidden; }
+a:focus-visible, button:focus-visible { outline: 4px solid #EF8557; outline-offset: 4px; }
+.fade { animation: fade .6s ease-out both; }
+@keyframes fade { from { opacity: 0 } to { opacity: 1 } }
+@media (prefers-reduced-motion: reduce) { .fade { animation: none } html { scroll-behavior: auto } }
